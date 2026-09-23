@@ -1,2 +1,2 @@
 # PS-FPS-SHADER
-PS FPS SHADER Issue Tracker
+I Need some Help, and Solves for Bugs
