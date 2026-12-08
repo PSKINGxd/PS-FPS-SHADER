@@ -1,0 +1,10 @@
+# Shader Pack Settings labels
+option.shadowDistance = Shadow Distance
+option.shadowDistance.comment = Radius of shadow rendering in blocks. Higher values show farther shadows and cost more GPU time.
+option.shadowMapResolution = Shadow Texture Resolution
+option.shadowMapResolution.comment = Shadow-map texture size. Higher values improve detail but increase GPU and memory cost.
+suffix.shadowDistance =  blocks
+value.shadowMapResolution.512 = 512 px (fast)
+value.shadowMapResolution.1024 = 1024 px
+value.shadowMapResolution.2048 = 2048 px
+value.shadowMapResolution.4096 = 4096 px (heavy)
